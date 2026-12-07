@@ -59,7 +59,9 @@ const Card = React.forwardRef((
     link,
     article,
     eventInscription,
-    document
+    document,
+    videos,
+    links
   },
   key
 ) => {
@@ -222,15 +224,27 @@ const Card = React.forwardRef((
               </div>}
           </div>
           <div className="gap-1 flex flex-col">
-            {currentLang === "es" ?
-              // separar texto en <p> por saltos de linea dobles. Sino el JSON pone 
-              // todo el texto junto
-              description_es.split('\n\n').map((line, index) =>
-                <Text type="p" className="mb-2" id="description" key={index}>{line}</Text>
-              )
-              : description_en.split('\n\n').map((line, index) =>
-                <Text type="p" className="mb-2" id="description" key={index}>{line}</Text>
-              )}
+            {/* Separar texto en párrafos por saltos de línea dobles.
+                "## " al inicio => subtítulo subrayado; "• " => viñeta sangrada */}
+            {(currentLang === "es" ? description_es : description_en).split('\n\n').map((line, index) => {
+              if (line.startsWith("## ")) {
+                return (
+                  <Heading
+                    level="h5"
+                    key={index}
+                    className="!mt-6 !mb-3 text-pretty underline decoration-primary-200 decoration-2 underline-offset-[6px]"
+                  >
+                    {line.slice(3)}
+                  </Heading>
+                );
+              }
+              if (line.startsWith("• ")) {
+                return (
+                  <Text type="p" className="mb-1 pl-6 -indent-4" key={index}>{line}</Text>
+                );
+              }
+              return <Text type="p" className="mb-2" key={index}>{line}</Text>;
+            })}
           </div>
 
 
@@ -251,7 +265,29 @@ const Card = React.forwardRef((
               )}
             </div>
           }
-          <div className="flex gap-3 ">
+          {Array.isArray(videos) && videos.length > 0 &&
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 w-full">
+              {videos.map((video, index) => {
+                const videoTitle = currentLang === "es" ? video.title_es : video.title_en;
+                return (
+                  <figure key={index} className="flex flex-col gap-2">
+                    <div className="relative w-full aspect-video overflow-hidden rounded-md">
+                      <iframe
+                        className="absolute inset-0 w-full h-full"
+                        src={`https://www.youtube-nocookie.com/embed/${video.youtubeId}`}
+                        title={videoTitle}
+                        loading="lazy"
+                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowFullScreen
+                      />
+                    </div>
+                    <Text type="small" className="text-white/70">{videoTitle}</Text>
+                  </figure>
+                );
+              })}
+            </div>
+          }
+          <div className="flex flex-wrap gap-3 ">
             {link && <Link href={link?.url} target="_blank" rel="noopener noreferrer">
               <Button variant="outline">{t(`newsEvents.newsEventsCard.buttons.${link?.text}`)}</Button>
             </Link>
@@ -275,7 +311,13 @@ const Card = React.forwardRef((
               </Button>
             </Link>
             }
-            
+            {Array.isArray(links) && links.map((extraLink, index) =>
+              <Link key={index} href={extraLink.url} target="_blank" rel="noopener noreferrer">
+                <Button variant="outline">{t(`newsEvents.newsEventsCard.buttons.${extraLink.text}`)}
+                  <ArrowTopRightIcon />
+                </Button>
+              </Link>
+            )}
           </div>
 
         </CardContent>

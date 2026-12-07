@@ -54,6 +54,8 @@ const NewsEvents = () => {
               document,
               eventInscription,
               article,
+              videos,
+              links,
             },
             key
           ) => {
@@ -79,6 +81,8 @@ const NewsEvents = () => {
                 document={document}
                 eventInscription={eventInscription}
                 article={article}
+                videos={videos}
+                links={links}
               ></NewsEventsCard>
             );
           }
