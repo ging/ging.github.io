@@ -1,6 +1,7 @@
 export const newsEvents = [
   {
     route: "/newsEvents",
+    slug: "pie-2025-26-aiquiz-autocorector",
     title_es: "Finalizan dos Proyectos de Innovación Educativa del GIE CyberAula sobre IA en la docencia",
     title_en: "CyberAula completes two Educational Innovation Projects on AI in teaching",
     date: "2026-12-07",
@@ -43,6 +44,7 @@ export const newsEvents = [
   },
   {
     route: "/newsEvents",
+    slug: "40-aniversario-internet",
     title_es: "40 Aniversario de internet en España",
     title_en: "40 Internet Anniversary in Spain",
     date: "2025-12-02",
@@ -108,6 +110,7 @@ export const newsEvents = [
  
   {
     route: "/newsEvents",
+    slug: "premio-cyberaula",
     title_es: "Premio Cyberaula",
       title_en: "Cyberaula Award",  
     description_en: 

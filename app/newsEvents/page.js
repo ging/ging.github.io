@@ -49,6 +49,7 @@ const NewsEvents = () => {
               keywords_en,
               keywords_es,
               img,
+              slug,
               agenda,
               link,
               document,
@@ -76,6 +77,7 @@ const NewsEvents = () => {
                 keywords_en={keywords_en}
                 keywords_es={keywords_es}
                 img={img}
+                slug={slug}
                 agenda={agenda}
                 link={link}
                 document={document}

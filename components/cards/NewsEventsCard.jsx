@@ -28,6 +28,16 @@ import { ArrowTopRightIcon } from "@radix-ui/react-icons";
 import { ExternalLinkIcon } from "@radix-ui/react-icons";
 import { DownloadIcon } from "@radix-ui/react-icons";
 
+// Identificador estable para el ancla de cada noticia (#slug)
+export const newsSlug = (slug, title) =>
+  slug ||
+  (title || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+
 const deleteSpaces = (string) => {
   let cleanStr = "";
   for (const char of [...string]) {
@@ -61,16 +71,18 @@ const Card = React.forwardRef((
     eventInscription,
     document,
     videos,
-    links
+    links,
+    slug
   },
   key
 ) => {
   const { t, i18n } = useTranslation();
   const currentLang = i18n.language;
   const keywords = currentLang === "es" ? keywords_es : keywords_en;
+  const anchor = newsSlug(slug, title_en);
 
   const compactCard = (
-    <div id={title_en}>
+    <div>
       <CustomCard
         className=
         " p-0 whitespace-nowrap rounded-md font-body text-sm text-text bg-background-300 border-none shadow-md hover:scale-[101%] transition-all overflow-hidden"
@@ -126,7 +138,7 @@ const Card = React.forwardRef((
         <CardFooter className=" p-4 pt-0">
           {route ? (
             <Button asChild variant="link" size="sm" radius="rounded_sm">
-              <Link rel="noopener noreferrer" href={`${route}#${title_en}`}>
+              <Link rel="noopener noreferrer" href={`${route}#${anchor}`}>
                 {t("newsEvents.newsEventsCard.readMore")}
 
                 <ArrowRightIcon />
@@ -140,7 +152,7 @@ const Card = React.forwardRef((
     </div>
   );
 
-  const expandedCard = <div id={title_en}>
+  const expandedCard = <div id={anchor} className="scroll-mt-24">
     <CustomCard className="py-6 flex flex-col items-start sm:flex-row gap-3 sm:gap-6 bg-transparent border-transparent shadow-none border-b-gray-500 border-b first:border-t first:border-t-gray-500 last:border-b-0 rounded-none ">
       <div
         className={`w-full min-w-[184px] sm:w-1/2 bg-cover sm:bg-center rounded-md`}
@@ -183,9 +195,7 @@ const Card = React.forwardRef((
 
           <div className="flex flex-col gap-2">
             <Link
-              href={route}
-              rel="noopener noreferrer"
-              target="_blank"
+              href={`${route}#${anchor}`}
               className="flex flex-row w-full gap-4 items-start sm:items-center transition-all hover:!text-blue-400"
             >
               <CardTitle

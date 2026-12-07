@@ -190,6 +190,7 @@ export default function Page() {
                   keywords_en,
                   keywords_es,
                   img,
+                  slug,
                   type,
                 },
                 key
@@ -211,6 +212,7 @@ export default function Page() {
                     keywords_en={keywords_en}
                     keywords_es={keywords_es}
                     img={img}
+                    slug={slug}
                   ></NewsEventsCard>
                 );
               }
