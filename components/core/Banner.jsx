@@ -39,7 +39,7 @@ BannerContent.displayName = "BannerContent";
 const BannerLogo = React.forwardRef(({ className, ...props }, ref) => (
   <Image
       className="w-36 md:w-48 mb-6 md:mb-6 max-w-40"
-      src="ging_logo.png"
+      src="/ging_logo.png"
       alt="Ging logo"
       fit="contain"
     />
@@ -81,7 +81,7 @@ const BannerImg = React.forwardRef(({ className, ...props }, ref) => (
   // <div ref={ref} className={cn("hidden md:flex relative w-1/2 h-full overflow-hidden  justify-center", className)}>
   //   <img
   //     className="w-80 h-80 p-8 rounded-full bg-background-200  flex items-center justify-center object-contain"
-  //     src="ging_logo.png"
+  //     src="/ging_logo.png"
   //     alt="icon"
   //   />
   // </div>

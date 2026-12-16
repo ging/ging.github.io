@@ -69,7 +69,7 @@ export default function Header(props) {
      
           <img
             className="object-contain"
-            src="ging_logo.png"
+            src="/ging_logo.png"
             alt="logo"
           />
       </a>

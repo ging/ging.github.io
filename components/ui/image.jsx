@@ -4,6 +4,12 @@ import React from "react";
 import clsx from "clsx";
 import { Mybadge } from "./mybadge";
 
+// Las rutas relativas ("assets/img/...") se resuelven desde la URL actual, así que
+// en /news/ o /news/<slug> apuntarían a /news/assets/... y no cargarían.
+// Se convierten en absolutas desde la raíz del sitio.
+const absoluteSrc = (src) =>
+  !src || /^([a-z]+:|\/)/i.test(src) ? src : `/${src}`;
+
 const Image = ({
   fit = "cover",
   src,
@@ -52,7 +58,7 @@ const Image = ({
       )}
       {/* Se pinta si hay una ruta de imagen */}
       { src && (
-        <img src={src} alt={alt} className={imageClasses} />
+        <img src={absoluteSrc(src)} alt={alt} className={imageClasses} />
       )}
       {badgeContent && (
         <Mybadge className={badgeLayout} variant={badgeVariant} size={badgeSize}>

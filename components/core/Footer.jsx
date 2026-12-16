@@ -30,7 +30,7 @@ export default function Footer(props) {
       <div className={projectLogoContainerClasses}>
       <Image
           className="min-w-40 max-w-[155px] opacity-70 mb-4" // Corrige la sintaxis del max-width
-          src="ging_logo.png"
+          src="/ging_logo.png"
           alt="ging logo"
           fit="contain"
         />
