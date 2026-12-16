@@ -84,7 +84,7 @@ const Card = React.forwardRef((
       >
         {showImage && (
           <Image
-            className="min-w-24 max-h-32 bg-blue-400 p-0 rounded-md"
+            className="min-w-24 max-h-40 bg-blue-400 p-0 rounded-md"
             src={img}
             fit="cover"
             alt={currentLang === "es"
