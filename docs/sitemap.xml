@@ -61,9 +61,27 @@
       <priority>1</priority>
 </url>
 <url>
-      <loc>https://ging.github.io/newsEvents</loc>
-      <lastmod>2026-14-01</lastmod>
+      <loc>https://ging.github.io/news</loc>
+      <lastmod>2026-12-15</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
+</url>
+<url>
+      <loc>https://ging.github.io/news/pie-2025-26-aiquiz-autocorector</loc>
+      <lastmod>2026-12-15</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.6</priority>
+</url>
+<url>
+      <loc>https://ging.github.io/news/40-aniversario-internet</loc>
+      <lastmod>2026-12-15</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.6</priority>
+</url>
+<url>
+      <loc>https://ging.github.io/news/premio-cyberaula</loc>
+      <lastmod>2026-12-15</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.6</priority>
 </url>
 </urlset>

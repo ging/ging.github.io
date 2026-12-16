@@ -1,6 +1,31 @@
 export const newsEvents = [
+    {
+
+    slug: "colab-mit-psycholinguistics-ai",
+    title_es: "Colaboración con el MIT en el proyecto \"Beyond Humans in Psycholinguistics: the Artificial Intelligence Era\"",
+    title_en: "Collaboration with MIT on the project \"Beyond Humans in Psycholinguistics: the Artificial Intelligence Era\"",
+    date: "2026-12-16",
+    description_es: "El Grupo de Internet de Nueva Generación (GING) de la Universidad Politécnica de Madrid ha participado en el proyecto **Beyond Humans in Psycholinguistics: the Artificial Intelligence Era**, financiado por la convocatoria **MIT Global Seed Funds**. El proyecto, desarrollado durante 2025 y 2026, ha reunido a investigadores de la UPM y del Massachusetts Institute of Technology (MIT). Ha sido coordinado por Pedro Reviriego de UPM y por Edward (Ted) Gibson del MIT.\n\nLos investigadores de este proyecto han estudiado cómo pueden ayudar los grandes modelos de lenguaje (LLM) a entender la forma en que las personas procesan el lenguaje. También han analizado las limitaciones y oportunidades que estos modelos ofrecen en psicolingüística. Uno de los principales resultados es que basta un número reducido de valoraciones humanas para alinear los LLM y que predigan con precisión características psicolingüísticas.\n\n## Estancias y charlas\n\nEl proyecto ha incluido visitas en ambas direcciones. Thomas Clark, del MIT, visitó la UPM, y Javier Conde y Carlos Arriaga, del GING, realizaron una estancia en el MIT. En estas visitas, los investigadores presentaron su trabajo ante grupos de investigación de las dos instituciones.\n\n• **Javier Conde, \"Democratizing Psycholinguistic Norms Generation with Large Language Models\" (junio 2026).** Javier explicó cómo el GING empezó a usar LLM para estimar normas psicolingüísticas. En los primeros experimentos, centrados en la familiaridad de las palabras, los modelos predecían mejor las valoraciones humanas que la frecuencia de uso de las palabras. A partir de ahí, el grupo amplió el trabajo a otros idiomas y desarrolló un procedimiento estandarizado en cinco pasos.\n\n[[doc:2]]\n\n• **Carlos Arriaga, \"Lost in decoding: Human words and small vocabularies in LLMs\" (9 diciembre 2026).** En la charla se analizó cómo influye en el lenguaje generado el mecanismo con el que los LLM eligen cada palabra. Por un lado, mostró que los métodos de muestreo habituales impiden al modelo producir en torno a la mitad de las palabras que una persona usaría en un contexto dado. Por otro, mostró que el razonamiento “paso a paso” se deteriora rápidamente al restringir el vocabulario del modelo, mientras que las respuestas directas mantienen su calidad aún restringiendo drásticamente el vocabulario.\n\n[[doc:1]]\n\n• **Thomas Hikaru, \"A Model of Approximate and Incremental Noisy-Channel Language Processing\" (20 junio de 2025).** ¿Cómo interpretamos correctamente frases que incluyen errores, ambigüedades o anomalías? Este seminario aborda esa cuestión desde la teoría del noisy-channel, que propone que los oyentes realizan inferencias probabilísticas sobre lo que el hablante probablemente quiso decir. Thomas presentará un modelo computacional que simula este tipo de procesamiento lingüístico como inferencia aproximada e incremental, capaz de explicar fenómenos observados en el comportamiento humano. Se ilustrará con tres estudios de caso que muestran cómo las personas reanalizan en tiempo real frases inicialmente interpretadas como correctas. Una oportunidad única para conocer investigación puntera en la frontera entre lingüística computacional, ciencia cognitiva e inteligencia artificial.\n\n## Publicaciones\n\nDurante el proyecto se han publicado, entre otros, los siguientes trabajos:\n\n• J. Conde, M. Grandury, T. Fu, C. Arriaga, G. Martínez, T. Clark, S. Trott, C. G. Green, P. Reviriego y M. Brysbaert (2026). **[\"Adding LLMs to the psycholinguistic norming toolbox: A practical guide to getting the most out of human ratings\"](https://doi.org/10.3758/s13428-026-03129-3)**. Behavior Research Methods. Este artículo es una guía práctica para usar LLM en la obtención de normas psicolingüísticas, como la familiaridad o la concreción de las palabras. Propone un procedimiento estandarizado y reproducible en cinco pasos. Además, muestra que ajustar el modelo con unos cientos de valoraciones humanas lo acerca mucho a los juicios de las personas.\n\n• T. H. Clark, C. Arriaga, J. Conde, G. Martínez y P. Reviriego (2026). **[\"To Words and Beyond: Probing Large Language Models for Sentence-Level Psycholinguistic Norms of Memorability and Reading Times\"](https://arxiv.org/abs/2603.12105)**. Preprint en arXiv. Este trabajo pasa del nivel de la palabra al de la frase completa. Evalúa si los LLM pueden estimar lo memorable que resulta una frase y cuánto se tarda en leerla. Los modelos ajustados con datos humanos superan a los métodos de referencia. En cambio, usar solo instrucciones da resultados irregulares.",
+    description_en: "The Next Generation Internet Group (GING) of Universidad Politécnica de Madrid has taken part in the project **Beyond Humans in Psycholinguistics: the Artificial Intelligence Era**, funded by the **MIT Global Seed Funds** call. Carried out during 2025 and 2026, the project brought together researchers from UPM and the Massachusetts Institute of Technology (MIT). It was coordinated by Pedro Reviriego from UPM and Edward (Ted) Gibson from MIT.\n\nThe researchers in this project have studied how large language models (LLMs) can help us understand the way people process language. They have also analysed the limitations and opportunities these models offer in psycholinguistics. One of the main results is that a small number of human ratings is enough to align LLMs so that they accurately predict psycholinguistic features.\n\n## Research stays and talks\n\nThe project included visits in both directions. Thomas Clark, from MIT, visited UPM, and Javier Conde and Carlos Arriaga, from GING, carried out a research stay at MIT. During these visits, the researchers presented their work to research groups at both institutions.\n\n• **Javier Conde, \"Democratizing Psycholinguistic Norms Generation with Large Language Models\" (June 2026).** Javier explained how GING started using LLMs to estimate psycholinguistic norms. In the first experiments, focused on word familiarity, the models predicted human ratings better than word frequency did. From there, the group extended the work to other languages and developed a standardised five-step procedure.\n\n[[doc:2]]\n\n• **Carlos Arriaga, \"Lost in decoding: Human words and small vocabularies in LLMs\" (9 December 2026).** The talk analysed how the mechanism LLMs use to choose each word affects the language they generate. On the one hand, he showed that common sampling methods prevent the model from producing around half of the words a person would use in a given context. On the other, he showed that “step-by-step” reasoning deteriorates quickly when the model's vocabulary is restricted, whereas direct answers keep their quality even when the vocabulary is drastically restricted.\n\n[[doc:1]]\n\n• **Thomas Hikaru, \"A Model of Approximate and Incremental Noisy-Channel Language Processing\" (20 June 2025).** How do we correctly interpret sentences that contain errors, ambiguities or anomalies? This seminar addresses that question from the perspective of noisy-channel theory, which proposes that listeners make probabilistic inferences about what the speaker most likely meant. Thomas will present a computational model that simulates this kind of language processing as approximate and incremental inference, able to explain phenomena observed in human behaviour. It will be illustrated with three case studies showing how people reanalyse, in real time, sentences initially interpreted as correct. A unique opportunity to learn about cutting-edge research at the frontier of computational linguistics, cognitive science and artificial intelligence.\n\n## Publications\n\nThe works published during the project include the following:\n\n• J. Conde, M. Grandury, T. Fu, C. Arriaga, G. Martínez, T. Clark, S. Trott, C. G. Green, P. Reviriego and M. Brysbaert (2026). **[\"Adding LLMs to the psycholinguistic norming toolbox: A practical guide to getting the most out of human ratings\"](https://doi.org/10.3758/s13428-026-03129-3)**. Behavior Research Methods. This article is a practical guide to using LLMs to obtain psycholinguistic norms, such as word familiarity or concreteness. It proposes a standardised, reproducible five-step procedure. It also shows that fine-tuning the model with a few hundred human ratings brings it very close to people's judgements.\n\n• T. H. Clark, C. Arriaga, J. Conde, G. Martínez and P. Reviriego (2026). **[\"To Words and Beyond: Probing Large Language Models for Sentence-Level Psycholinguistic Norms of Memorability and Reading Times\"](https://arxiv.org/abs/2603.12105)**. Preprint on arXiv. This work moves from the word level to the whole sentence. It assesses whether LLMs can estimate how memorable a sentence is and how long it takes to read. Models fine-tuned with human data outperform the baseline methods. In contrast, using prompting alone gives inconsistent results.",
+    documents: [
+      {
+        text: "slides",
+        url: "/assets/documents/sampling-y-vocab.pdf",
+        download: "sampling-y-vocab.pdf",
+      },
+      {
+        text: "slides",
+        url: "/assets/documents/Democratizing_Psycholinguistic_Norms_Generation_v3.pptx",
+        download: "Democratizing_Psycholinguistic_Norms_Generation_v3.pptx",
+      },
+    ],
+    keywords_es: ["Psicolingüística", "Inteligencia Artificial", "LLM", "Ciencia Cognitiva", "MIT","UPM"],
+    keywords_en: ["Psycholinguistics","UPM", "Artificial Intelligence", "LLM", "Cognitive Science", "MIT"],
+    img: "assets/img/newsEvents/psycholing-llm.png",
+    category: "new",
+  },
   {
-    route: "/newsEvents",
+
     slug: "pie-2025-26-aiquiz-autocorector",
     title_es: "Finalizan dos Proyectos de Innovación Educativa del GIE CyberAula sobre IA en la docencia",
     title_en: "CyberAula completes two Educational Innovation Projects on AI in teaching",
@@ -43,7 +68,7 @@ export const newsEvents = [
     category: "new",
   },
   {
-    route: "/newsEvents",
+
     slug: "40-aniversario-internet",
     title_es: "40 Aniversario de internet en España",
     title_en: "40 Internet Anniversary in Spain",
@@ -90,12 +115,13 @@ export const newsEvents = [
         description: "Cóctel",
       },
     },
-    
-    document: {
-      text: "downloadArticle",
-      url: "/assets/documents/Articulo_FHT.pdf",
-      download: "Articulo_FHT.pdf",
-    },
+    documents: [
+      {
+        text: "downloadArticle",
+        url: "/assets/documents/Articulo_FHT.pdf",
+        download: "Articulo_FHT.pdf",
+      },
+    ],
     eventInscription: {
       text: "inscription",
       url: "https://eventos.upm.es/143851/detail/40o-aniversario-de-internet-en-espana.html",
@@ -109,7 +135,7 @@ export const newsEvents = [
 
  
   {
-    route: "/newsEvents",
+
     slug: "premio-cyberaula",
     title_es: "Premio Cyberaula",
       title_en: "Cyberaula Award",  
@@ -119,7 +145,8 @@ export const newsEvents = [
 ,
     description_es:
       "El grupo de Innovación Educativa CyberAula es uno de los tres premiados por la UPM en la convocatoria de premios de innovación educativa de 2024. En esta entrevista destaca las últimas actuaciones del GIE principlamente centradas en la mejora docente de materias del área de informátiva (escaperooms, juegos, herramientas de IA...) , y su visión de la innovación educativa:  \n\n \"Es cierto que puede requerir un esfuerzo considerable por parte del profesorado, especialmente al principio. Sin embargo, este trabajo inicial puede ser visto como una inversión que a largo plazo genera muchos beneficios. \"\n\n  \"Una vez que las nuevas metodologías y herramientas están integradas y optimizadas, tienden a ser más eficientes y pueden incluso reducir la carga de trabajo docente, por ejemplo, a través de sistemas de evaluación automatizados o recursos digitales reutilizables.\" \n\n \"Las metodologías activas, las herramientas digitales y los recursos interactivos suelen generar un mayor interés y motivación en los alumnos, ya que se acercan más a sus hábitos y expectativas en el contexto actual. (...) Valoran las actividades que promueven su participación activa, el aprendizaje colaborativo y la aplicación práctica de los conocimientos. También hemos visto que todo lo relacionado con la inteligencia artificial (IA) les atrae mucho, así que, por ejemplo, hemos desarrollado una herramienta de generación de preguntas tipo test con IA para las asignaturas y les ha encantado. \"\n\n \"Evaluar el impacto es muy importante para entender la eficacia y realizar los ajustes necesarios.\"",
-    link: {
+        date: "2025",
+      link: {
       text: "web",
       url: "Cyberaula.com",
     },

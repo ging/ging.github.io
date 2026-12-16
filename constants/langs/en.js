@@ -8,6 +8,7 @@ export const en = {
     designSystem: "Design system",
     documentation: "Documentation",
     projects: "Projects",
+    news: "News",
   },
   header: {
     publicationstab: "Research",
@@ -60,6 +61,8 @@ export const en = {
     },
   },
  newsEvents: {
+    backToNews: "Back to news",
+    relatedArticles: "Related articles",
     title: "News and events",
     titleArchive: "News and events archive",
     newsEventsCard: {
@@ -72,6 +75,7 @@ export const en = {
       buttons: {
         inscription: "Inscription",
         downloadArticle: "Download article",
+        slides: "Download slides",
         web: "See web",
         article: "See article",
         github: "Code on GitHub",

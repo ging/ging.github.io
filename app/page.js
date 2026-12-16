@@ -41,6 +41,16 @@ import {
   BannerLogo,
 } from "@/components/core/Banner";
 
+// En la portada solo se muestran las noticias más recientes
+// (de más nueva a más antigua; las que no tienen fecha, al final)
+const HOME_NEWS_COUNT = 3;
+const newsTime = (n) => Date.parse(n.date) || -Infinity;
+const latestNews = newsEvents
+  .map((n, index) => ({ n, index }))
+  .sort((a, b) => newsTime(b.n) - newsTime(a.n) || a.index - b.index)
+  .slice(0, HOME_NEWS_COUNT)
+  .map(({ n }) => n);
+
 // UI
 export default function Page() {
   const { t, i18n } = useTranslation();
@@ -174,7 +184,7 @@ export default function Page() {
             {t("newsEvents.title")}{" "}
           </Heading>
           <div className="flex flex-col sm:grid sm:grid-cols-2 lg:grid-cols-3 4xl:grid-cols-4 gap-3">
-            {newsEvents.map(
+            {latestNews.map(
               (
                 {
                   className,
@@ -186,7 +196,6 @@ export default function Page() {
                   time,
                   location,
                   category,
-                  route,
                   keywords_en,
                   keywords_es,
                   img,
@@ -208,7 +217,6 @@ export default function Page() {
                     description_en={description_en}
                     description_es={description_es}
                     location={location}
-                    route={route}
                     keywords_en={keywords_en}
                     keywords_es={keywords_es}
                     img={img}
@@ -218,7 +226,7 @@ export default function Page() {
               }
             )}
           </div>
-          <Link href="/newsEvents" className="flex justify-end">
+          <Link href="/news" className="flex justify-end">
             <Button variant="link" className="mt-4">
               {t("newsEvents.button")}{" "}
               <ArrowForwardIcon className="mt-0.5" sx={{ fontSize: 22 }} />

@@ -7,7 +7,8 @@ const config = require('./next.config.mjs');
 console.log(config.basePath)
 console.log(config.default.basePath)
 
-const basePathTailwind = config.default.basePath;
+// next.config.mjs exporta una función por defecto; la config base está en nextConfig
+const basePathTailwind = config.nextConfig.basePath;
 // const basePathTailwind = process.env.BASE_PATH || '';
 
 module.exports = {

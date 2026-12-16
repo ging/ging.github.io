@@ -10,6 +10,7 @@ export const es = {
     designSystem: "Sistema de diseño",
     documentation: "Documentación",
     projects: "Proyectos",
+    news: "Noticias",
   },
   header: {
     publicationstab: "Publicaciones",
@@ -59,6 +60,8 @@ export const es = {
     },
   },
   newsEvents: {
+    backToNews: "Volver a noticias",
+    relatedArticles: "Noticias relacionadas",
     title: "Noticias y Eventos",
       titleArchive: "Archivo de Noticias y Eventos",
     newsEventsCard: {
@@ -71,6 +74,7 @@ export const es = {
        buttons: {
         inscription: "Inscripción",
         downloadArticle: "Descargar artículo",
+        slides: "Descargar presentación",
         web: "Ver web",
         article: "Ver artículo",
         github: "Código en GitHub",

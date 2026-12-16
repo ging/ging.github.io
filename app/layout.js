@@ -34,7 +34,7 @@ export default function RootLayout({ children }) {
   return (
     // <html className={` ${sourceSans.variable} ${inter.variable} `}>
           <html className={` ${dmSans.variable} ${inter.variable} `} lang="en">
-     <meta charset="UTF-8" />
+     <meta charSet="UTF-8" />
       <body className="bg-background text-text">
         <Header route={"/"} />
         <main className="min-h-[70dvh]">

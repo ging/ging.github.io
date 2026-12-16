@@ -77,7 +77,7 @@ const Heading = ({ level = "h1", children, className = "" }) => {
   const sizeClasses = {
     h1: "text-36 sm:text-40 mb-6 font-medium",
     h2: "text-32 sm:text-36 mb-4 font-medium",
-    h3: "text-28 sm:text-32 mb-4 font-medium 3xl:text-40",
+    h3: "text-28 sm:text-32 mb-4 font-medium",
     h4: "text-24 sm:text-24 mb-2 font-medium",
     h5: "text-20 sm:text-20 mb-2 font-medium",
     h6: "text-base font-medium uppercase mb-2",
