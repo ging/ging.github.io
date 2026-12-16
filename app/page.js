@@ -183,7 +183,7 @@ export default function Page() {
           <Heading level="h3" className="mt-3">
             {t("newsEvents.title")}{" "}
           </Heading>
-          <div className="flex flex-col sm:grid sm:grid-cols-2 lg:grid-cols-3 4xl:grid-cols-4 gap-3">
+          <div className="flex flex-col sm:grid sm:grid-cols-2 lg:grid-cols-3 4xl:grid-cols-4 gap-3 2xl:gap-6">
             {latestNews.map(
               (
                 {

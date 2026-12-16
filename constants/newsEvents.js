@@ -15,8 +15,8 @@ export const newsEvents = [
       },
       {
         text: "slides",
-        url: "/assets/documents/Democratizing_Psycholinguistic_Norms_Generation_v3.pptx",
-        download: "Democratizing_Psycholinguistic_Norms_Generation_v3.pptx",
+        url: "/assets/documents/Democratizing_Psycholinguistic_Norms_Generation_v3.pdf",
+        download: "Democratizing_Psycholinguistic_Norms_Generation_v3.pdf",
       },
     ],
     keywords_es: ["Psicolingüística", "Inteligencia Artificial", "LLM", "Ciencia Cognitiva", "MIT","UPM"],
